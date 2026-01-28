@@ -47,14 +47,21 @@ Calendar (Date table)
 
 4️⃣ DAX Measures
 Created key measures including:
+Average Order Value (AOV)
+Avg spent per customer
+Quantity Returned
 Total Revenue
 Total Profit
+Total Quantity
+Total Orders
 Total Quantity Sold
-Average Order Value (AOV)
 Return Rate %
 Profit Margin
 Repeat Customer Rate
-Previous Month Sales & Orders
+Repeat Customers
+Total cost
+Total Customer spend
+Previous Month Returns & Orders & Revenue
 
 -----
 
